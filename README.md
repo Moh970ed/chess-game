@@ -2,6 +2,8 @@
 
 A terminal chess game written in pure Python, with a Minimax AI (alpha-beta pruning, move ordering and iterative deepening). Play against the computer, watch two AIs play each other, or play against a friend on the same keyboard.
 
+**Play / Download:** [Chess Minimax AI on Itch.io](https://moh970ed.itch.io/chess-minimax-ai)
+
 ## Features
 
 - Full 8x8 board with colour squares and chess symbols (or plain ASCII mode)
@@ -18,6 +20,12 @@ A terminal chess game written in pure Python, with a Minimax AI (alpha-beta prun
 - A terminal that supports UTF-8 and ANSI colours (VS Code's terminal, Windows Terminal, macOS Terminal, most Linux terminals)
 
 ## Getting started
+
+### Option 1: Download from Itch.io
+
+You can download the game directly from [Itch.io](https://moh970ed.itch.io/chess-minimax-ai).
+
+### Option 2: Run from source
 
 ```bash
 git clone https://github.com/Moh970ed/chess-game.git
